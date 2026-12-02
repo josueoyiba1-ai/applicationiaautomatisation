@@ -1,0 +1,11 @@
+ton-projet/
+├── app.py                  ← remplace l'ancien
+├── requirements.txt        ← remplace l'ancien
+├── requirements-dev.txt    ← nouveau (optionnel, pour pytest)
+├── packages.txt            ← nouveau (Tesseract pour l'OCR)
+├── .streamlit/
+│   └── config.toml         ← nouveau (thème et limite d'upload)
+├── extraction.py           ← inchangés
+├── finance.py
+├── features.py
+└── ai_analysis.py
