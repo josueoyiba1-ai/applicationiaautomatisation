@@ -1,0 +1,11 @@
+streamlit==1.45.1
+pyarrow==19.0.1
+pandas
+openpyxl
+PyMuPDF
+python-dotenv
+openai>=1.66
+plotly
+reportlab
+pytesseract
+Pillow
